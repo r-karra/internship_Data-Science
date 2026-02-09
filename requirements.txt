@@ -62,7 +62,7 @@ mpmath==1.3.0
 mystmd==1.3.26
 narwhals==1.31.0
 nbclient==0.10.2
-nbconvert==7.16.6
+nbconvert==7.17.0
 nbdime==4.0.2
 nbformat==5.10.4
 nest-asyncio==1.6.0
